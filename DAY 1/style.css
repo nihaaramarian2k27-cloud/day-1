@@ -1,0 +1,16 @@
+h2{
+    text-align: center;
+    color:rgb(171,171,239);
+    background-color: brown;
+    border: 2px solid yellow ;
+    border-style: solid;
+    border-color: black;
+}
+table,th,td{
+    border: 2px solid red;
+
+}
+image{
+    height: 50px;
+    width: 70;
+}
